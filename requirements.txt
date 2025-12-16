@@ -3,3 +3,4 @@ flask-cors
 numpy
 imutils
 opencv-python-headless
+gunicorn
